@@ -10,7 +10,9 @@ Kelebihan Memakai Node.js
 3. Langkah - langkah melakukan instalasi NodeJs pada Windows 10
 
       a. Membuka browser kemudian kunjungi alamat ini https://nodejs.org/en/
+
       b. Setelah berada di situs web dari NodeJS, langkah selanjutnya silahkan klik Download yang LTS, karena itu yang     direkomendasikan.
+
       c. Selanjutnya klik kanan pada software NodeJs yang sudag didownload, lalu klik kanan install.
 
 4. Hasil instalasi berupa screenshot versi nodejs dan npm yang berhasil dipasang
