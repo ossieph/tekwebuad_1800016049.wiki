@@ -15,6 +15,8 @@ Untuk instalasi di Windows, cukup mengunduh installer yang telah disediakan untu
 
 4. Hasil instalasi berupa screenshot versi nodejs dan npm yang berhasil dipasang
 
+![1](https://user-images.githubusercontent.com/62318886/76925064-d3aad880-690a-11ea-8a67-4107366cf842.PNG)
+
 
 
 
