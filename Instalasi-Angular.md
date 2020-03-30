@@ -20,6 +20,8 @@ Langkah - langkah membuat projek baru
 
 2. Kemudian kita akan membuat projek baru dengan perintah ng new Nama_Projek.
 
+   ![1 2](https://user-images.githubusercontent.com/62318886/77896165-0e652700-72a2-11ea-97a9-e08657837270.PNG)
+
 3. Ini adalah folder yang merupakan resources yang digunakan untuk projek.
 
 4. Selanjutnya kita masuk ke dalam server dengan menggunakan ng serve. Lali kita cari localhost yang terdapat disana
