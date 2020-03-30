@@ -21,7 +21,7 @@ Langkah - langkah membuat Navigasi pada Angular:
 5. Kemudian masuk ke file app-routing-module.ts kemudian ketikan "import { Praktikum3Component} from '-/pages
    /praktikum3.componen';
    
-   
+   ![3](https://user-images.githubusercontent.com/62318886/77918842-a2e18080-72c6-11ea-819b-5ee8620972b1.PNG)
 
 6. Pada "counst routes" tambahkan :
    
