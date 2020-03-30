@@ -18,4 +18,23 @@ Langkah - langkah membuat Navigasi pada Angular:
 
     
 
+5. Kemudian masuk ke file app-routing-module.ts kemudian ketikan "import { Praktikum3Component} from '-/pages
+   /praktikum3.componen';
+   
+      
+
+6. Pada "counst routes" tambahkan :
+   
+   {path: 'Praktikum3', component: Praktikum3Component},
+
+
+
+7. Setelah itu agar Praktikum3 bisa ternavigasi kehalaman berikutnya, pada file halaman utama ditambahkan
+   "routerLink = '/Praktikum3' " dan pada bagian bawah ditambahkan "<router-outlet></router-outlet> seperti
+   gambar dibawah ini.
+
+
+8. Ini merupakan halaman utama yang mana pada Praktikum 3 sudah bisa ternavigasi ke halaman berikutnya dengan 
+   munculnya tulisan " praktikum 3 works!"
+
   
