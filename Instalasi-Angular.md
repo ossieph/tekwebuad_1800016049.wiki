@@ -29,6 +29,8 @@ Langkah - langkah membuat projek baru
 4. Selanjutnya kita masuk ke dalam server dengan menggunakan ng serve. Lali kita cari localhost yang terdapat disana
    misal localhost:4200.
 
+  ![1 3](https://user-images.githubusercontent.com/62318886/77897333-baf3d880-72a3-11ea-8c46-015a17bdb9db.PNG)
+
 5. Dan ini merupakan tampilan projek kkta yang sudah masuk ke dalam server yang dijalankan dengan localhost.
 
 6. Kemudian kita buka file index.html
