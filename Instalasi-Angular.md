@@ -24,6 +24,8 @@ Langkah - langkah membuat projek baru
 
 3. Ini adalah folder yang merupakan resources yang digunakan untuk projek.
 
+   ![1 5](https://user-images.githubusercontent.com/62318886/77896997-46209e80-72a3-11ea-91d4-f9c6c4fcadeb.PNG)
+
 4. Selanjutnya kita masuk ke dalam server dengan menggunakan ng serve. Lali kita cari localhost yang terdapat disana
    misal localhost:4200.
 
