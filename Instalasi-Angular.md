@@ -3,8 +3,38 @@ Langkah-Langkah yang dilakukan untuk melakukan instalali Angular :
    
    npm install -g @angular/cli
 
-2.setelah proses installasi pastikan angular cli telah terinstall dengan benar dan cek kembali versinnya dengan menggunakan perintah
+2.Setelah proses installasi pastikan angular cli telah terinstall dengan benar dan cek kembali versinnya 
+  dengan menggunakan perintah
 
    ng -v
 
-3. angular sudah berhasil terinstall.
+3. Angular sudah berhasil terinstall.
+
+Langkah - langkah membuat projek baru
+1. Untuk melihat apakah Angular sudah terinstal atau belum bisa menggunakan perintah ng --version, yang mana bisa juga
+   bisa digunakan untuk mengetahui versi dari Angular yang sudah terinstal.
+
+2. Kemudian kita akan membuat projek baru dengan perintah ng new Nama_Projek.
+
+3. Ini adalah folder yang merupakan resources yang digunakan untuk projek.
+
+4. Selanjutnya kita masuk ke dalam server dengan menggunakan ng serve. Lali kita cari localhost yang terdapat disana
+   misal localhost:4200.
+
+5. Dan ini merupakan tampilan projek kkta yang sudah masuk ke dalam server yang dijalankan dengan localhost.
+
+6. Kemudian kita buka file index.html
+
+7. Ini adalah file tambahan yang diberi nama halaman-utama.html.
+
+
+Langkah - langkah untuk upload folder projek yang telah kita buat sebelumnya.
+1. git init.
+
+2. git status.
+
+3. git commit -m "tekweb1800016049"
+
+4.git remote add origin
+
+5. git push -u origin master
