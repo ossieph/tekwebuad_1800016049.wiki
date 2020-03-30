@@ -11,4 +11,11 @@ Langkah - langkah membuat Navigasi pada Angular:
 
 3. Gambar dibawah ini merupakan Source Code dari Halaman Utama diatas.
 
+   ![1 1](https://user-images.githubusercontent.com/62318886/77915573-ea194280-72c1-11ea-9f7c-981cce3ed76e.PNG)
+
+4. Selanjutnya membuat navigasi untuk Praktikum3. Pertama membuat Component terlebih dahulu, dengan perintah 
+   "ng g c pages/Praktikum3". Kemudian akan muncul beberapa file.
+
+    
+
   
