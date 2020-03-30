@@ -16,12 +16,12 @@ Langkah - langkah membuat Navigasi pada Angular:
 4. Selanjutnya membuat navigasi untuk Praktikum3. Pertama membuat Component terlebih dahulu, dengan perintah 
    "ng g c pages/Praktikum3". Kemudian akan muncul beberapa file.
 
-    
+    ![2](https://user-images.githubusercontent.com/62318886/77918457-1d5dd080-72c6-11ea-9219-ac915cc2bb76.PNG)
 
 5. Kemudian masuk ke file app-routing-module.ts kemudian ketikan "import { Praktikum3Component} from '-/pages
    /praktikum3.componen';
    
-      
+   
 
 6. Pada "counst routes" tambahkan :
    
