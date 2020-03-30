@@ -3,8 +3,8 @@ Langkah-Langkah yang dilakukan untuk melakukan instalali Angular :
    
    npm install -g @angular/cli
 
-2.Setelah proses installasi pastikan angular cli telah terinstall dengan benar dan cek kembali versinnya 
-  dengan menggunakan perintah
+2. Setelah proses installasi pastikan angular cli telah terinstall dengan benar dan cek kembali versinnya 
+   dengan menggunakan perintah
 
    ng -v
 
@@ -35,6 +35,6 @@ Langkah - langkah untuk upload folder projek yang telah kita buat sebelumnya.
 
 3. git commit -m "tekweb1800016049"
 
-4.git remote add origin
+4. git remote add origin
 
 5. git push -u origin master
