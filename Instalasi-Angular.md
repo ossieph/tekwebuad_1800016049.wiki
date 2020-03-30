@@ -33,7 +33,7 @@ Langkah - langkah membuat projek baru
 
 5. Dan ini merupakan tampilan projek kkta yang sudah masuk ke dalam server yang dijalankan dengan localhost.
 
-6. Kemudian kita buka file index.html
+   ![1 4](https://user-images.githubusercontent.com/62318886/77897776-538a5880-72a4-11ea-871c-653bed3084ae.PNG
 
 7. Ini adalah file tambahan yang diberi nama halaman-utama.html.
 
