@@ -34,6 +34,7 @@ Langkah - langkah membuat Navigasi pada Angular:
    gambar dibawah ini.
 
    
+   ![5](https://user-images.githubusercontent.com/62318886/77919916-faccb700-72c7-11ea-99a8-36089883cddb.PNG)
 
 8. Ini merupakan halaman utama yang mana pada Praktikum 3 sudah bisa ternavigasi ke halaman berikutnya dengan 
    munculnya tulisan " praktikum 3 works!"
