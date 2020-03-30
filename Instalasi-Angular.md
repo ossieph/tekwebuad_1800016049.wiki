@@ -3,6 +3,8 @@ Langkah-Langkah yang dilakukan untuk melakukan instalali Angular :
    
    npm install -g @angular/cli
 
+   
+
 2. Setelah proses installasi pastikan angular cli telah terinstall dengan benar dan cek kembali versinnya 
    dengan menggunakan perintah
 
@@ -13,6 +15,8 @@ Langkah-Langkah yang dilakukan untuk melakukan instalali Angular :
 Langkah - langkah membuat projek baru
 1. Untuk melihat apakah Angular sudah terinstal atau belum bisa menggunakan perintah ng --version, yang mana bisa juga
    bisa digunakan untuk mengetahui versi dari Angular yang sudah terinstal.
+
+   ![1 1](https://user-images.githubusercontent.com/62318886/77894424-75cda780-729f-11ea-9b3f-7ab142e97774.PNG)
 
 2. Kemudian kita akan membuat projek baru dengan perintah ng new Nama_Projek.
 
