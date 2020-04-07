@@ -121,8 +121,26 @@
 **I. Membuat Dialog Konfirmasi Hapus Data**
 
    1. Membuat komponen dialog-konfirmasi dengan menggunakan perintah " ng g c dialog-konfirmasi1"
+
+     ![y](https://user-images.githubusercontent.com/62318886/78687727-ae642580-791e-11ea-9bb3-20d021df0029.PNG)
+
    2. Menambahkan source code  "import {DialogKonfirmasi1Component} from './dialog-konfimasi/dialog-konfimasi.component';" 
       dan source code konfirmasiHapus().
+
+      ![z](https://user-images.githubusercontent.com/62318886/78687741-b1f7ac80-791e-11ea-8616-70c05cf40acd.PNG)
+
    3. Menambahkan source code dibawah ini dalam dialog-konfimasi1.html.
+
+      ![z1](https://user-images.githubusercontent.com/62318886/78687753-b623ca00-791e-11ea-9f61-3d37399ca907.PNG)
+
    4. Memasukkan fungsi konfirmasi() kedalam dialaog-konfirmasi1.ts seperti gambar dibawah ini.
-   5. Ini merupakan hasil dari Dialog Konfirmasi Hapus Data.
+
+      ![z2](https://user-images.githubusercontent.com/62318886/78687765-b91eba80-791e-11ea-989d-f3f1dcf49829.PNG)
+
+   5. Memanggil fungsi konfimasiHapus()
+
+     ![z3](https://user-images.githubusercontent.com/62318886/78687792-bfad3200-791e-11ea-964d-841bbe865f59.PNG)
+
+   6. Ini merupakan hasil dari dialog konfirmasi hapus data.
+
+     ![z4](https://user-images.githubusercontent.com/62318886/78687809-c340b900-791e-11ea-949b-b87afd523c07.PNG)
