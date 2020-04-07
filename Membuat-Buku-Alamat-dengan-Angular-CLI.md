@@ -15,3 +15,5 @@
    1. Memasukkan modul komponen material kedalam modul app.module.ts.
 
       ![b](https://user-images.githubusercontent.com/62318886/78677994-95ee0e00-7912-11ea-967e-3abd48259cc6.PNG)
+
+   2. Memasukkaan komponen desain pada app.component.html.
