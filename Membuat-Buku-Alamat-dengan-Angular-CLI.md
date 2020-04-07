@@ -142,3 +142,5 @@
       ![z3](https://user-images.githubusercontent.com/62318886/78689203-43b3e980-7920-11ea-9381-dd864d0ec6aa.PNG)
 
    6. Dan ini merupakan hasil dati konfirmasi hapus.
+
+      ![z4](https://user-images.githubusercontent.com/62318886/78689373-76f67880-7920-11ea-9463-21eaf3d414aa.PNG)
