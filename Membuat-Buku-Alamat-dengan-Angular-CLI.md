@@ -10,7 +10,7 @@
        
       ![a](https://user-images.githubusercontent.com/62318886/78671792-f3ca2800-7909-11ea-95f7-2d1d086e041a.PNG)
 
-C. Menerapkan Template dalam Aplikasi
+**C. Menerapkan Template dalam Aplikasi**
    
    1. Memasukkan modul komponen material kedalam modul app.module.ts
 
