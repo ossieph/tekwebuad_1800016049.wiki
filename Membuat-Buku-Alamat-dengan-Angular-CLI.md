@@ -32,6 +32,17 @@
 **E. Membuat Card Daftar Alamat**
 
    1. Memasukkan komponen card, list, dan icon kedalam app.module.ts.
+
+      ![f](https://user-images.githubusercontent.com/62318886/78681076-79ec6b80-7916-11ea-9a53-539f16c15b0f.PNG)
+
    2. Kemudian membuat desain card pada app.component.html.
+
+      ![g](https://user-images.githubusercontent.com/62318886/78681097-7e188900-7916-11ea-80f3-556f688fe659.PNG)
+
    3. Setelah itu menambahkan source code dibawah ini kedalam app.component.css.
+
+      ![h](https://user-images.githubusercontent.com/62318886/78681109-8375d380-7916-11ea-8af4-cae20460978d.PNG)
+
    4. Gambar dibawah ini tampilan pada daftar alamat.
+ 
+      ![i](https://user-images.githubusercontent.com/62318886/78681128-88d31e00-7916-11ea-9e79-28a6bffe9b9b.PNG)
