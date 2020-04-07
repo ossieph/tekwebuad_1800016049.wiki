@@ -47,7 +47,7 @@
  
       ![i](https://user-images.githubusercontent.com/62318886/78681128-88d31e00-7916-11ea-9e79-28a6bffe9b9b.PNG)
 
-F. Membuat List Menu
+**F. Membuat List Menu**
 
    1. Menambahkan source code dibawah ini pada app.module.ts.
 
@@ -61,10 +61,16 @@ F. Membuat List Menu
 
       ![l](https://user-images.githubusercontent.com/62318886/78682566-59251580-7918-11ea-9076-6915e3ff8733.PNG)
 
-G. Membuat Penambah Alamat
+**G. Membuat Penambah Alamat**
 
    1. Mengimport module MatDialog, MatFrom, dan MatInput pada app.modul.ts.
    2. Kemudian membuat komponen tambah alamat dengan menggunakan perintah "ng g c tambah-alamat1".
    3. Saat komponen tambah alamat dibuat maka pada sistem angular otomatis akan muncul code "import
       {TambahAlamat1Component } from'./tambah-alamat/tambah-alamat.component';" dan pada declarations juga muncul kode 
       TambahAlamat1Component. 
+   4. Memasukan source code entryComponent:[TambahAlamat1Component] pada @ngModule.
+   5. Kemudian menambahkan source code dibawah ini kedalam tambah-alamat.html.
+   6. Menambahkan source code "import {MatDialog, MatDialog, MAT_DIALOG_DATA} from '@angular/material/dialog';"
+      dan source code buatAlamat().
+   7. Memanggil fungsi tambahAlamat() menggunakan perintah "(click)="tambahAlamat()"" pada file app.component.html.
+   8. Dan ini adalah hasil dari Tambah Alamat.
