@@ -12,9 +12,6 @@
 
 **C. Menerapkan Template dalam Aplikasi**
 
-    1. Memasukan modul komponen Material kedalam modul app.module.ts
-
-    2. Memasukkan komponen desain pada app.component.html.
 **D. Membuat Toolbar**
 
     1. Menambahkan CSS pada file app.component.css seperti gambar dibawah ini:
