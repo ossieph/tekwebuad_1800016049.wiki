@@ -50,8 +50,16 @@
 F. Membuat List Menu
 
    1. Menambahkan source code dibawah ini pada app.module.ts.
+
+      ![j](https://user-images.githubusercontent.com/62318886/78682567-59251580-7918-11ea-93aa-bef31a22e6ea.PNG)
+
    2. Kemudian menambahkan juga source code dibawah ini pada app.component.html.
+
+      ![k](https://user-images.githubusercontent.com/62318886/78682570-59bdac00-7918-11ea-92ee-c19ea55c4a00.PNG)
+
    3. Dan gambar dibawah ini merupakan hasil dari list menu.
+
+      ![l](https://user-images.githubusercontent.com/62318886/78682566-59251580-7918-11ea-9076-6915e3ff8733.PNG)
 
 G. Membuat Penambah Alamat
 
