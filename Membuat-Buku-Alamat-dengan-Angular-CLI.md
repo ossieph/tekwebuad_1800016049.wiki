@@ -27,6 +27,7 @@
       ![d](https://user-images.githubusercontent.com/62318886/78680400-9fc54080-7915-11ea-901b-84b76b171ae1.PNG)
    2. Gambar dibawah ini merupakan hasil dari source code diatas.
 
+      ![e](https://user-images.githubusercontent.com/62318886/78680415-a653b800-7915-11ea-8555-5d9de30afdf9.PNG)
 **E. Membuat Card Daftar Alamat**
 
    1. Memasukkan komponen card, list, dan icon kedalam app.module.ts.
