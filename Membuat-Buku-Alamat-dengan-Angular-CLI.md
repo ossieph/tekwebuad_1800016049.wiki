@@ -97,12 +97,26 @@
 
 **H. Membuat Detail Alamat**
 
-   1. Membuat komponen detail-alamat dengan menggunakan perintah "ng g c detail-alamat1",
+   1. Membuat komponen detail-alamat dengan menggunakan perintah "ng g c detail-alamat1".
+
+     ![t](https://user-images.githubusercontent.com/62318886/78686826-b40d3b80-791d-11ea-844b-fccbfb3c66df.PNG)
+
    2. Menambahkan source code dibawah ini dalam detail-alamat1.component.html.
+
+      ![u](https://user-images.githubusercontent.com/62318886/78686844-b7a0c280-791d-11ea-9242-c83fdf8ec680.PNG)
+
    3. Menambahkan source code "import {DetailAlamatComponent} from './detail-alamat/detail-alamat.component';" dan 
       source code detailAlamat().
+
+      ![v](https://user-images.githubusercontent.com/62318886/78686863-bc657680-791d-11ea-8207-0bd26519fb49.PNG)
+
    4. Memanggil fungsi detailAlamat() menggunakan perintah "(click)="detailAlamat"" pada file app.component.html.
+
+      ![w](https://user-images.githubusercontent.com/62318886/78686895-c38c8480-791d-11ea-92fc-517d1a0ced5d.PNG)
+
    5. Gambar dibawah ini merupakan hasil dari Dialog Detail Alamat.
+
+      ![x](https://user-images.githubusercontent.com/62318886/78686906-c7200b80-791d-11ea-986b-7376c7017717.PNG)
 
 **I. Membuat Dialog Konfirmasi Hapus Data**
 
