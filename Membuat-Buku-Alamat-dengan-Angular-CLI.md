@@ -28,7 +28,6 @@
 **E. Membuat Card Daftar Alamat**
 
      Card daftar alamat ini digunakan untuk menampilkan data alamat.
-
    1. Memasukkan komponen card, list, dan icon kedalam app.module.ts.
    2. Kemudian membuat desain card pada app.component.html.
    3. Setelah itu menambahkan source code dibawah ini kedalam app.component.css.
