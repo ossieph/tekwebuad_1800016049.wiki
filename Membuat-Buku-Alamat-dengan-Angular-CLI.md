@@ -138,4 +138,7 @@
       ![z2](https://user-images.githubusercontent.com/62318886/78687765-b91eba80-791e-11ea-989d-f3f1dcf49829.PNG)
  
    5. Memanggil fungsi konfirmasiHapus().
+
+      ![z3](https://user-images.githubusercontent.com/62318886/78689203-43b3e980-7920-11ea-9381-dd864d0ec6aa.PNG)
+
    6. Dan ini merupakan hasil dati konfirmasi hapus.
