@@ -64,13 +64,33 @@
 **G. Membuat Penambah Alamat**
 
    1. Mengimport module MatDialog, MatFrom, dan MatInput pada app.modul.ts.
+
+      ![m](https://user-images.githubusercontent.com/62318886/78684091-47447200-791a-11ea-93f3-791b598d3f4e.PNG)
+
    2. Kemudian membuat komponen tambah alamat dengan menggunakan perintah "ng g c tambah-alamat1".
+
+      ![n](https://user-images.githubusercontent.com/62318886/78684098-48759f00-791a-11ea-993c-4d88cad4f582.PNG)
+
    3. Saat komponen tambah alamat dibuat maka pada sistem angular otomatis akan muncul code "import
       {TambahAlamat1Component } from'./tambah-alamat/tambah-alamat.component';" dan pada declarations juga muncul kode 
       TambahAlamat1Component. 
    4. Memasukan source code entryComponent:[TambahAlamat1Component] pada @ngModule.
+
+      ![o](https://user-images.githubusercontent.com/62318886/78684115-4ca1bc80-791a-11ea-8094-f561f27b6f11.PNG)
+
    5. Kemudian menambahkan source code dibawah ini kedalam tambah-alamat.html.
+
+      ![p](https://user-images.githubusercontent.com/62318886/78684149-54616100-791a-11ea-97db-44a0659884d8.PNG)
+
    6. Menambahkan source code "import {MatDialog, MatDialog, MAT_DIALOG_DATA} from '@angular/material/dialog';"
       dan source code buatAlamat().
+
+      ![q](https://user-images.githubusercontent.com/62318886/78684160-575c5180-791a-11ea-919e-d4318699b185.PNG)
+
    7. Memanggil fungsi tambahAlamat() menggunakan perintah "(click)="tambahAlamat()"" pada file app.component.html.
+
+      ![r](https://user-images.githubusercontent.com/62318886/78684178-5e835f80-791a-11ea-92d0-39f90322ea6c.PNG)
+
    8. Dan ini adalah hasil dari Tambah Alamat.
+
+      ![s](https://user-images.githubusercontent.com/62318886/78684193-63481380-791a-11ea-9920-ff6d7d6b3750.PNG)
