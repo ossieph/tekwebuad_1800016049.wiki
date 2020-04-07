@@ -14,4 +14,4 @@
    
    1. Memasukkan modul komponen material kedalam modul app.module.ts.
 
-     ![b](https://user-images.githubusercontent.com/62318886/78675886-e2841a00-790f-11ea-9f2a-f78eb738c45d.PNG)
+      
