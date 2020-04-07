@@ -14,6 +14,8 @@
 
    1. Memasukan Modul Komponen Material kedalam modul app.module.ts.
 
+     ![b](https://user-images.githubusercontent.com/62318886/78671831-00e71700-790a-11ea-8a64-fc3e8b9aae7d.PNG)
+
    2. Memasukkan komponen desain pada app.component.html.
 
 **D. Membuat Toolbar**
