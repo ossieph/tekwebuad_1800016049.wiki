@@ -7,34 +7,28 @@
    1. Membuat project baru Angular dengan menggunakan perintah "ng new buku-alamat1".
    2. Memasang Template, pada project ini menggunakan Material Desain sebagai framework UI. Untuk mengintegrasikan MD 
       kedalam project Angular dengan menggunakan perintah "ng add @angular/material".
-         
-      
-     
+       
+      ![a](https://user-images.githubusercontent.com/62318886/78671792-f3ca2800-7909-11ea-95f7-2d1d086e041a.PNG)
+
 **C. Menerapkan Template dalam Aplikasi**
 
     1. Memasukan modul komponen Material kedalam modul app.module.ts.
 
+       ![b](https://user-images.githubusercontent.com/62318886/78671831-00e71700-790a-11ea-8a64-fc3e8b9aae7d.PNG)
 
     2. Memasukkan komponen desain pada app.component.html.
-
+       
+       ![c](https://user-images.githubusercontent.com/62318886/78671895-18be9b00-790a-11ea-8fdd-79eb0ef6dcbc.PNG)
 
 **D. Membuat Toolbar**
 
     1. Menambahkan CSS pada file app.component.css seperti gambar dibawah ini:
 
-    
+       ![d](https://user-images.githubusercontent.com/62318886/78671945-26742080-790a-11ea-8971-c6e8ac55ae75.PNG)
 
-    2. Menambahkan modul komponen Button pada app.module.ts.
+    2. Gambar dibawah ini merupakan hasil dari source code diatas:
 
-
-
-    3. Mambahkan button pada app.component.html didalam Toolbar.
-
-
-
-    4. Gambar dibawah ini merupakan hasil dari source code diatas:
-
-
+      ![e](https://user-images.githubusercontent.com/62318886/78671964-312eb580-790a-11ea-8123-4ef6f9e7dbf3.PNG)
 
 **E. Membuat Card Daftar Alamat**
 
