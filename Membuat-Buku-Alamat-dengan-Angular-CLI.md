@@ -24,3 +24,10 @@ D. Membuat Toolbar
 
    1. Menambahkan CSS pada file app.component.css seperti gambar dibawah ini.
    2. Gambar dibawah ini merupakan hasil dari source code diatas.
+
+E. Membuat Card Daftar Alamat
+
+   Card daftar alamat ini digunakan untuk menampilkan data alamat.
+
+   1. Memasukkan komponen card, list, dan icon kedalam app.module.ts.
+   2. Kemudian membuat desain card pada app.component.html.
