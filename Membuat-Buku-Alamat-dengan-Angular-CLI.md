@@ -18,5 +18,9 @@
 
    2. Memasukkaan komponen desain pada app.component.html.
 
-     
       ![c](https://user-images.githubusercontent.com/62318886/78678971-d601c080-7913-11ea-94fb-209ea9021ce1.PNG)
+
+D. Membuat Toolbar
+
+   1. Menambahkan CSS pada file app.component.css seperti gambar dibawah ini.
+   2. Gambar dibawah ini merupakan hasil dari source code diatas.
