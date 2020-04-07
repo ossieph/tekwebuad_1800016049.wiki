@@ -94,3 +94,21 @@
    8. Dan ini adalah hasil dari Tambah Alamat.
 
       ![s](https://user-images.githubusercontent.com/62318886/78684193-63481380-791a-11ea-9920-ff6d7d6b3750.PNG)
+
+**H. Membuat Detail Alamat**
+
+   1. Membuat komponen detail-alamat dengan menggunakan perintah "ng g c detail-alamat1",
+   2. Menambahkan source code dibawah ini dalam detail-alamat1.component.html.
+   3. Menambahkan source code "import {DetailAlamatComponent} from './detail-alamat/detail-alamat.component';" dan 
+      source code detailAlamat().
+   4. Memanggil fungsi detailAlamat() menggunakan perintah "(click)="detailAlamat"" pada file app.component.html.
+   5. Gambar dibawah ini merupakan hasil dari Dialog Detail Alamat.
+
+**I. Membuat Dialog Konfirmasi Hapus Data**
+
+   1. Membuat komponen dialog-konfirmasi dengan menggunakan perintah " ng g c dialog-konfirmasi1"
+   2. Menambahkan source code  "import {DialogKonfirmasi1Component} from './dialog-konfimasi/dialog-konfimasi.component';" 
+      dan source code konfirmasiHapus().
+   3. Menambahkan source code dibawah ini dalam dialog-konfimasi1.html.
+   4. Memasukkan fungsi konfirmasi() kedalam dialaog-konfirmasi1.ts seperti gambar dibawah ini.
+   5. Ini merupakan hasil dari Dialog Konfirmasi Hapus Data.
