@@ -139,8 +139,8 @@
 
    5. Memanggil fungsi konfimasiHapus()
 
-     ![z3](https://user-images.githubusercontent.com/62318886/78687792-bfad3200-791e-11ea-964d-841bbe865f59.PNG)
+     ![z3](https://user-images.githubusercontent.com/62318886/78688527-8fb25e80-791f-11ea-8c6c-429286531ae5.PNG)
 
    6. Ini merupakan hasil dari dialog konfirmasi hapus data.
 
-     ![z4](https://user-images.githubusercontent.com/62318886/78687809-c340b900-791e-11ea-949b-b87afd523c07.PNG)
+     ![z4](https://user-images.githubusercontent.com/62318886/78688550-950fa900-791f-11ea-8572-bf445704a7b6.PNG)
