@@ -17,3 +17,6 @@
       ![b](https://user-images.githubusercontent.com/62318886/78677994-95ee0e00-7912-11ea-967e-3abd48259cc6.PNG)
 
    2. Memasukkaan komponen desain pada app.component.html.
+
+     
+      ![c](https://user-images.githubusercontent.com/62318886/78678971-d601c080-7913-11ea-94fb-209ea9021ce1.PNG)
