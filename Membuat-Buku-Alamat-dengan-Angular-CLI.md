@@ -108,7 +108,7 @@
    3. Menambahkan source code "import {DetailAlamatComponent} from './detail-alamat/detail-alamat.component';" dan 
       source code detailAlamat().
 
-      ![v](https://user-images.githubusercontent.com/62318886/78686863-bc657680-791d-11ea-8207-0bd26519fb49.PNG)
+      ![v](https://user-images.githubusercontent.com/62318886/78687363-46adda80-791e-11ea-9bbc-83b9561b9ffb.PNG)
 
    4. Memanggil fungsi detailAlamat() menggunakan perintah "(click)="detailAlamat"" pada file app.component.html.
 
