@@ -26,6 +26,7 @@
    2. Gambar dibawah ini merupakan hasil dari source code diatas.
 
 **E. Membuat Card Daftar Alamat**
+
      Card daftar alamat ini digunakan untuk menampilkan data alamat.
 
    1. Memasukkan komponen card, list, dan icon kedalam app.module.ts.
