@@ -46,3 +46,17 @@
    4. Gambar dibawah ini tampilan pada daftar alamat.
  
       ![i](https://user-images.githubusercontent.com/62318886/78681128-88d31e00-7916-11ea-9e79-28a6bffe9b9b.PNG)
+
+F. Membuat List Menu
+
+   1. Menambahkan source code dibawah ini pada app.module.ts.
+   2. Kemudian menambahkan juga source code dibawah ini pada app.component.html.
+   3. Dan gambar dibawah ini merupakan hasil dari list menu.
+
+G. Membuat Penambah Alamat
+
+   1. Mengimport module MatDialog, MatFrom, dan MatInput pada app.modul.ts.
+   2. Kemudian membuat komponen tambah alamat dengan menggunakan perintah "ng g c tambah-alamat1".
+   3. Saat komponen tambah alamat dibuat maka pada sistem angular otomatis akan muncul code "import
+      {TambahAlamat1Component } from'./tambah-alamat/tambah-alamat.component';" dan pada declarations juga muncul kode 
+      TambahAlamat1Component. 
