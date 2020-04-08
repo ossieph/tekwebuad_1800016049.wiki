@@ -155,7 +155,7 @@ J. Membuat API menggunakan Codeigniter
 
       Ini merupakan isi dari folder rest-api tersebut.
 
-
+      ![1 2](https://user-images.githubusercontent.com/62318886/78736898-77226280-7978-11ea-8bbd-8bf97707c853.PNG)
 
 K. Mengatur Koneksi HTTP Angular
 
