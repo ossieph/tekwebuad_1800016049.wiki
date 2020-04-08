@@ -192,9 +192,28 @@
 
    3. Membuka file pada rest-api/application/config/database.php dan mengisikan buku-alamat1 pada atribut database.
 
+      ![8](https://user-images.githubusercontent.com/62318886/78757517-d26b4980-79a6-11ea-9ea6-b8edd08fef16.PNG)
+
    4. Berikutnya membuka file rest-api/application/Api.php dan samakan dengan kode berikut:
+
+      ![9](https://user-images.githubusercontent.com/62318886/78757530-d72ffd80-79a6-11ea-94fb-5c533d78d6d5.PNG)
+
    5. Menampilkan data pada aplikasi angular, membuka file api.service.ts dan update file sehingga menjadi seperti kode berikut:
+
+      ![10](https://user-images.githubusercontent.com/62318886/78757538-dac38480-79a6-11ea-83d5-56a9a6dabbc3.PNG)
+
    6. Mengganti getData() menjadi kode dibawah ini pada file app.component.ts
-   7.  Selanjutnya menjalankan aplikasi angular dan memerikas apakah data alamat tadi sudah tersedia dengan memeriksa Network pada Browser.
+
+      ![11](https://user-images.githubusercontent.com/62318886/78757549-df883880-79a6-11ea-9df8-dd53e8791195.PNG)
+
+   7. Selanjutnya menjalankan aplikasi angular dan memerikas apakah data alamat tadi sudah tersedia dengan memeriksa Network pada Browser.
+
+     ![12](https://user-images.githubusercontent.com/62318886/78757559-e151fc00-79a6-11ea-98d0-c53e0bfd24a6.PNG)
+
    8. Mengupdate file app.component.html sehingga seperti kode berikut ini:
-   9. Gambar di bawah ini merupakan contoh tampilan data yang diambil dati server,
+
+      ![13](https://user-images.githubusercontent.com/62318886/78757563-e4e58300-79a6-11ea-9a7a-98e7b816f635.PNG) 
+
+   9. Gambar di bawah ini merupakan contoh tampilan data yang diambil dati server.
+
+      ![14](https://user-images.githubusercontent.com/62318886/78757571-e7e07380-79a6-11ea-93f4-3d980961c470.PNG)
