@@ -207,9 +207,7 @@
       ![11](https://user-images.githubusercontent.com/62318886/78757549-df883880-79a6-11ea-9df8-dd53e8791195.PNG)
 
    7. Selanjutnya menjalankan aplikasi angular dan memerikas apakah data alamat tadi sudah tersedia dengan memeriksa Network pada Browser.
-
-     ![12](https://user-images.githubusercontent.com/62318886/78757559-e151fc00-79a6-11ea-98d0-c53e0bfd24a6.PNG)
-
+      ![12](https://user-images.githubusercontent.com/62318886/78757869-5fae9e00-79a7-11ea-8391-944aa32a5032.PNG)
    8. Mengupdate file app.component.html sehingga seperti kode berikut ini:
 
       ![13](https://user-images.githubusercontent.com/62318886/78757563-e4e58300-79a6-11ea-9a7a-98e7b816f635.PNG) 
