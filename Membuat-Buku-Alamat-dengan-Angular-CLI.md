@@ -149,8 +149,10 @@ J. Membuat API menggunakan Codeigniter
 
    1. Melakukan instalasi codeigniter, langkah pertama mengunduh file dari repositori github https://github.com/faridsurya
       /restapi_codeigniter. Kemudian mengekstrak file tersebut dan dipindah di c:xampp/htdocs dan ubah nama folder menjadi 
-      rest-api.
-     
+      rest-api. 
+
+      ![1 1](https://user-images.githubusercontent.com/62318886/78736767-2874c880-7978-11ea-9255-8f3e2c0b9121.PNG)
+
       Ini merupakan isi dari folder rest-api tersebut.
 
 
