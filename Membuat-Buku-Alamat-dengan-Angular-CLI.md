@@ -216,8 +216,24 @@
 
       ![14](https://user-images.githubusercontent.com/62318886/78757571-e7e07380-79a6-11ea-93f4-3d980961c470.PNG)
 
-M. Menampilkan Data
+**M. Menampilkan Data**
    
    1. Menyesuaiakan trigger pada tombol yang membuka dialog detail data pada app.component.html
    2. Membuka file app.component.ts dan menyesuaikan kode berikut ini:
-   3. 
+   3. Memperbarui kode pada file detail-alamat1.ts seperti gambar berikut ini:
+   4. Memyesuaikan kode berikut pada file detail-alamat1.component.html.
+   5. Gambar dibawah ini merupakan hasil dari menampilkan data.
+
+**N. Memperbarui Data**
+
+   1. Langkah pertama, membuka file app.component.html dan menambahkan kode berikut ini:
+   2. Menambahkan kode pada bagian editAlamat(data) di file app.component.ts.
+   3. Menyesuaikan kode berikut pada file tambah-alamat.component.ts.
+   4. Menyesuaikan kode berikut pada file app.component.ts.
+   5. Ini merupakan hasil dari Memperbarui Data yang akan muncul secara otomatis.
+
+**O. Menghapus Data**
+   
+   1. Menambahkan fungsi penghapus data pada app.component.ts menyesuaikan gambar berikut ini.
+   2. Kemudian menambahkan perintah hapus pada tombol yang sudah dilengkapi dengan parameter id data.
+   3. Gambar dibawah ini merupakan hasil dari konfirmasi hapus.
