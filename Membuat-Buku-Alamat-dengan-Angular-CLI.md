@@ -179,3 +179,15 @@
    5. Menajalankan aplikasi Angular dan memeriksa halaman console pada browser dan fokus pada bagian Network.
 
       ![5](https://user-images.githubusercontent.com/62318886/78737063-dda78080-7978-11ea-9ff3-5aa50db8ee3a.PNG)
+
+L. Menampilkan Data Server
+
+   1. Menyedian data pada Api, langkah pertama membuat Mysql database menggunakan phpmyadmin memulai browser alamat localhost/phpmyadmin, dan membuat database dengan nama buku-alamat1 yang didalamnya terdapat tabel alamat.
+   2. Kemudian memasukan data kedalam tabel, maka hasilnya akan seperti ini:
+   3. Membuka file pada rest-api/application/config/database.php dan mengisikan buku-alamat1 pada atribut database.
+   4. Berikutnya membuka file rest-api/application/Api.php dan samakan dengan kode berikut:
+   5. Menampilkan data pada aplikasi angular, membuka file api.service.ts dan update file sehingga menjadi seperti kode berikut:
+   6. Mengganti getData() menjadi kode dibawah ini pada file app.component.ts
+   7.  Selanjutnya menjalankan aplikasi angular dan memerikas apakah data alamat tadi sudah tersedia dengan memeriksa Network pada Browser.
+   8. Mengupdate file app.component.html sehingga seperti kode berikut ini:
+   9. Gambar di bawah ini merupakan contoh tampilan data yang diambil dati server,
