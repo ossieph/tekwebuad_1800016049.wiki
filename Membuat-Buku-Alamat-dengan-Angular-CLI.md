@@ -99,7 +99,7 @@
 
    1. Membuat komponen detail-alamat dengan menggunakan perintah "ng g c detail-alamat1".
 
-     ![t](https://user-images.githubusercontent.com/62318886/78686826-b40d3b80-791d-11ea-844b-fccbfb3c66df.PNG)
+     ![t](https://user-images.githubusercontent.com/62318886/78736495-81902c80-7977-11ea-8774-010f114c1711.PNG)
 
    2. Menambahkan source code dibawah ini dalam detail-alamat1.component.html.
 
