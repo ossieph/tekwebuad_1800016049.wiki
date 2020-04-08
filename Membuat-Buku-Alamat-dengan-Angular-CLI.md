@@ -174,7 +174,7 @@
 
    4. Kemudian mengimport ApiService dan menambahkan kode getData() pada file app.component.ts.
 
-      ![4](https://user-images.githubusercontent.com/62318886/78737056-daac9000-7978-11ea-835f-950b80d1e0f5.PNG)
+      ![11](https://user-images.githubusercontent.com/62318886/78775535-9218c500-79c0-11ea-9bbf-9ec1bb33c412.PNG)
 
    5. Menajalankan aplikasi Angular dan memeriksa halaman console pada browser dan fokus pada bagian Network.
 
