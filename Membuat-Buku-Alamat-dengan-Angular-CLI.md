@@ -145,7 +145,7 @@
 
       ![z4](https://user-images.githubusercontent.com/62318886/78689373-76f67880-7920-11ea-9463-21eaf3d414aa.PNG)
 
-J. Membuat API menggunakan Codeigniter
+**J. Membuat API menggunakan Codeigniter**
 
    1. Melakukan instalasi codeigniter, langkah pertama mengunduh file dari repositori github https://github.com/faridsurya
       /restapi_codeigniter. Kemudian mengekstrak file tersebut dan dipindah di c:xampp/htdocs dan ubah nama folder menjadi 
@@ -157,7 +157,7 @@ J. Membuat API menggunakan Codeigniter
 
       ![1 2](https://user-images.githubusercontent.com/62318886/78736898-77226280-7978-11ea-8bbd-8bf97707c853.PNG)
 
-K. Mengatur Koneksi HTTP Angular
+**K. Mengatur Koneksi HTTP Angular**
 
    1. Memasang modul HTTP pada app.module.ts seperti gambar dibawah ini:
 
