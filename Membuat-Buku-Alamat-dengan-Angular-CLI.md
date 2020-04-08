@@ -215,3 +215,9 @@
    9. Gambar di bawah ini merupakan contoh tampilan data yang diambil dati server dan  yang disudah diperbarui otomatis.
 
       ![14](https://user-images.githubusercontent.com/62318886/78757571-e7e07380-79a6-11ea-93f4-3d980961c470.PNG)
+
+M. Menampilkan Data
+   
+   1. Menyesuaiakan trigger pada tombol yang membuka dialog detail data pada app.component.html
+   2. Membuka file app.component.ts dan menyesuaikan kode berikut ini:
+   3. 
