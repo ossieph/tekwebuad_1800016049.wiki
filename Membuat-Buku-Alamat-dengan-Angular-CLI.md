@@ -212,6 +212,6 @@
 
       ![13](https://user-images.githubusercontent.com/62318886/78757563-e4e58300-79a6-11ea-9a7a-98e7b816f635.PNG) 
 
-   9. Gambar di bawah ini merupakan contoh tampilan data yang diambil dati server.
+   9. Gambar di bawah ini merupakan contoh tampilan data yang diambil dati server dan  yang disudah diperbarui otomatis.
 
       ![14](https://user-images.githubusercontent.com/62318886/78757571-e7e07380-79a6-11ea-93f4-3d980961c470.PNG)
