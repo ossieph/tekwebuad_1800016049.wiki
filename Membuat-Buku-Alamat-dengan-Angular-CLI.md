@@ -122,7 +122,7 @@
 
    1. Membuat komponen dialog-konfirmasi dengan menggunakan perintah " ng g c dialog-konfirmasi1"
 
-     ![y](https://user-images.githubusercontent.com/62318886/78687727-ae642580-791e-11ea-9bb3-20d021df0029.PNG)
+      ![y](https://user-images.githubusercontent.com/62318886/78736668-ee0b2b80-7977-11ea-9562-afb5f4f3230e.PNG)
 
    2. Menambahkan source code  "import {DialogKonfirmasi1Component} from './dialog-konfimasi/dialog-konfimasi.component';" 
       dan source code konfirmasiHapus().
