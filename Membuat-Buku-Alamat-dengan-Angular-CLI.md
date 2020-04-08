@@ -180,11 +180,18 @@
 
       ![5](https://user-images.githubusercontent.com/62318886/78737063-dda78080-7978-11ea-9ff3-5aa50db8ee3a.PNG)
 
-L. Menampilkan Data Server
+**L. Menampilkan Data Server**
 
    1. Menyedian data pada Api, langkah pertama membuat Mysql database menggunakan phpmyadmin memulai browser alamat localhost/phpmyadmin, dan membuat database dengan nama buku-alamat1 yang didalamnya terdapat tabel alamat.
+
+      ![6](https://user-images.githubusercontent.com/62318886/78757138-35a8ac00-79a6-11ea-813b-18b49d2ca00b.PNG)
+
    2. Kemudian memasukan data kedalam tabel, maka hasilnya akan seperti ini:
+
+      ![7](https://user-images.githubusercontent.com/62318886/78757151-3a6d6000-79a6-11ea-979d-998cb29f8d27.PNG)
+
    3. Membuka file pada rest-api/application/config/database.php dan mengisikan buku-alamat1 pada atribut database.
+
    4. Berikutnya membuka file rest-api/application/Api.php dan samakan dengan kode berikut:
    5. Menampilkan data pada aplikasi angular, membuka file api.service.ts dan update file sehingga menjadi seperti kode berikut:
    6. Mengganti getData() menjadi kode dibawah ini pada file app.component.ts
